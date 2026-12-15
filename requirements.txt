@@ -1,0 +1,25 @@
+
+# Data analysis
+numpy
+pandas
+
+# Geospatial analysis
+geopandas
+shapely
+pyproj
+
+# Visualization
+matplotlib
+seaborn
+plotly
+folium
+branca
+
+# Statistical modeling
+pymc
+pytensor
+arviz
+
+# Jupyter Notebook support
+ipykernel
+nbformat

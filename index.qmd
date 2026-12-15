@@ -1,0 +1,195 @@
+
+---
+title: "Home"
+page-layout: full
+---
+
+::: {.hero-section}
+
+::: {.hero-content}
+
+<div class="hero-label">
+URBAN TRANSPORTATION & SPATIAL ANALYSIS
+</div>
+
+# Assessing the Relationship Between Public Transit Proximity and Motor Vehicle Crash Rates in New York City
+
+<p class="hero-description">
+Utilizing New York City Police Department (NYPD) motor vehicle crash data from 2016 to 2026 and the location of Metropolitan Transportation Authority (MTA) subway stations to analyze the relationship between public transit proximity and crash rates, through the creation of concentric rings around subway stations and the comparison of the crash rates at these varying distances.
+</p>
+
+::: {.hero-buttons}
+
+[<i class="bi bi-map-fill"></i> Explore Interactive Map](map.qmd){.btn .btn-primary-custom}
+
+[<i class="bi bi-journal-text"></i> Read the Analysis](Final_Project_Analysis.html){.btn .btn-outline-custom}
+
+:::
+
+<div class="hero-author">
+<i class="bi bi-person-circle"></i> Research by Erika Fenty
+</div>
+
+:::
+
+:::
+
+
+## Project Overview
+
+This project investigates whether proximity to New York City's subway stations is associated with differences in motor vehicle crash rates.
+
+Using spatial analysis and statistical modeling, the project examines how crash rates vary across five distance bands surrounding subway stations throughout New York City's five boroughs.
+
+::: {.feature-grid}
+
+::: {.feature-card}
+
+<div class="feature-icon">
+<i class="bi bi-geo-alt-fill"></i>
+</div>
+
+### Spatial Analysis
+
+Create concentric distance bands around 493 subway stations and use Voronoi polygons to assign geographic territories to their nearest station.
+
+:::
+
+::: {.feature-card}
+
+<div class="feature-icon">
+<i class="bi bi-bar-chart-fill"></i>
+</div>
+
+### Crash Density
+
+Calculate motor vehicle crash counts and crash density within five distance bands, accounting for differences in geographic area.
+
+:::
+
+::: {.feature-card}
+
+<div class="feature-icon">
+<i class="bi bi-graph-up-arrow"></i>
+</div>
+
+### Statistical Modeling
+
+Apply a Negative Binomial regression model to assess differences in crash rates while accounting for station-level variation and polygon area.
+
+:::
+
+:::
+
+
+## Interactive Crash Density Map
+
+Explore the spatial distribution of motor vehicle crash density within 500 meters of New York City's subway stations.
+
+The interactive map displays the five concentric distance bands, with color shading representing crash density.
+
+::: {.map-preview-container}
+
+[![NYC subway station crash density map](images/map_preview.png){.map-preview}](map.qmd)
+
+<div class="map-preview-caption">
+NYC Motor Vehicle Crash Density by Distance from Subway Stations
+</div>
+
+<div class="text-center">
+[<i class="bi bi-arrows-fullscreen"></i> Open Interactive Map](map.qmd){.btn .btn-primary-custom}
+</div>
+
+:::
+
+
+## What You Will Learn
+
+This analysis explores several important aspects of urban transportation and spatial relationships:
+
+- How motor vehicle crashes are distributed across New York City's five boroughs.
+- How crash frequency varies by month and hour of the day.
+- How to create concentric distance bands around subway stations using GeoPandas and Shapely.
+- How Voronoi polygons can be used to prevent overlapping station territories from being double-counted.
+- How crash density changes with increasing distance from subway stations.
+- How Negative Binomial regression can be used to analyze crash count data.
+- How to interpret incidence rate ratios (IRRs), confidence intervals, and percentage changes in crash rates.
+
+
+## Research Question & Hypotheses
+
+**Research Question:**
+
+Does distance from a subway station impact the number of motor vehicle crashes in New York City?
+
+**Null Hypothesis:**
+
+There is no relationship between the number of vehicle crashes and proximity to subway stations.
+
+**Alternative Hypothesis:**
+
+There is a relationship between the number of vehicle crashes and proximity to subway stations.
+
+
+## Data Sources
+
+The analysis uses two publicly available datasets.
+
+| Dataset | Source | Description |
+|:---|:---|:---|
+| Motor Vehicle Collisions – Crashes | [NYC Open Data](https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Crashes/h9gi-nx95/about_data) | NYPD motor vehicle crash records for New York City's five boroughs. |
+| MTA Subway Stations | [New York State Open Data](https://data.ny.gov/Transportation/MTA-Subway-Stations/39hk-dx4f/about_data) | Geographic locations of Metropolitan Transportation Authority subway stations. |
+
+The crash dataset covers the 2016–2026 study period, and the subway station dataset provides the geographic reference points for the spatial analysis.
+
+
+## Run It Yourself
+
+The analysis was conducted using Python, Jupyter Notebook, and Quarto. You can reproduce the project using the following steps.
+
+**1. Clone the GitHub repository**
+
+```bash
+git clone https://github.com/YOUR-USERNAME/nyc-crashes-and-subway-proximity.git
+
+cd nyc-crashes-and-subway-proximity
+```
+
+**2. Install the Python dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**3. Prepare the data**
+
+Download the NYPD Motor Vehicle Collisions dataset and the MTA Subway Stations dataset from the sources listed above.
+
+Update the file paths in the notebook to point to your local data files. The notebook also requires the NYC geographic boundary and census geography files used in the analysis.
+
+**4. Render the Quarto website**
+
+```bash
+quarto render
+```
+
+**5. Preview the website locally**
+
+```bash
+quarto preview
+```
+
+The rendered website will be saved in the `docs/` directory.
+
+
+---
+
+::: {.closing-section}
+
+## Explore the Relationship Between Transit and Road Safety
+
+Explore the interactive map and full analysis to learn more about the spatial relationship between subway station proximity and motor vehicle crash rates in New York City.
+
+[Explore the Map <i class="bi bi-arrow-right"></i>](map.qmd){.btn .btn-primary-custom}
+
+:::
