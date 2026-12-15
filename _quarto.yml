@@ -1,0 +1,58 @@
+
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - map.qmd
+    - Final_Project_Analysis.ipynb
+
+resources:
+  - m_crash_density.html
+  - images/
+
+website:
+  title: "NYC Crashes & Subway Proximity"
+  description: "Assessing the relationship between public transit proximity and motor vehicle crash rates in New York City."
+  site-url: "https://YOUR-USERNAME.github.io/nyc-crashes-and-subway-proximity/"
+  repo-url: "https://github.com/YOUR-USERNAME/nyc-crashes-and-subway-proximity"
+
+  navbar:
+    background: "#17324D"
+    foreground: "#FFFFFF"
+    left:
+      - text: '<i class="bi bi-house-door-fill"></i> Home'
+        href: index.qmd
+
+      - text: '<i class="bi bi-map-fill"></i> Map'
+        href: map.qmd
+
+      - text: '<i class="bi bi-journal-text"></i> Notebook'
+        href: Final_Project_Analysis.html
+
+    right:
+      - icon: github
+        href: "https://github.com/YOUR-USERNAME/nyc-crashes-and-subway-proximity"
+        aria-label: GitHub
+        target: _blank
+
+  page-footer:
+    background: "#17324D"
+    foreground: "#FFFFFF"
+    left: |
+      Data Sources: NYC Open Data (NYPD Motor Vehicle Collisions)
+      and New York State Open Data (MTA Subway Stations).
+    right: "Created by Erika Fenty"
+
+format:
+  html:
+    theme:
+      light: [flatly, styles.scss]
+      dark: [darkly, styles.scss]
+    toc: false
+    smooth-scroll: true
+    anchor-sections: true
+    code-tools: true
+
+execute:
+  freeze: auto

@@ -1,0 +1,33 @@
+
+---
+title: "Interactive Crash Density Map"
+page-layout: full
+---
+
+<div class="map-instructions">
+
+Explore the map by zooming and panning. Hover over a polygon
+to view its station ID, distance band, and crash density.
+Click a polygon to view additional information.
+
+</div>
+
+<div class="map-embed">
+
+  <iframe
+    src="m_crash_density.html"
+    title="NYC Subway Station Crash Density Map"
+    class="map-iframe"
+    loading="lazy">
+  </iframe>
+
+</div>
+
+<div class="map-open-link">
+
+  <a href="m_crash_density.html" target="_blank" rel="noopener">
+    <i class="bi bi-box-arrow-up-right"></i>
+    Open the map in a new tab
+  </a>
+
+</div>
